@@ -4,7 +4,7 @@ Welcome to the snapics wiki!
 
 [SnaPics Heroku]() (this link doesn't work yet...)
 
-+ [MVP list](map-list)
++ [MVP list](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
