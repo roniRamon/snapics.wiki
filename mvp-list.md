@@ -17,6 +17,8 @@
     * Logged in users can comment on a photo
     * the comments count is display on each photo
 5. Tags
+    * Users can add tags to their photos 
+    * Users can view photos by specific tag 
 
 6. A production README 
 7. Hosting on Heroku
