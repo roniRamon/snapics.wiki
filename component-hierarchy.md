@@ -14,8 +14,15 @@
       * State: `session`
 
 # Photos
+* `ImageIndexContainer` + `ImageIndex`
+  * Route:
+  * State: `Images`, `Users`
+  * Components:
+    * `ImageIndexItem`
+    * State: `Image[:id]`, `User[:id]`
 
-![](/Users/roni/Downloads/snapic/snapicsHomePage.jpg)
+
+* 
 
 # Albums
 
