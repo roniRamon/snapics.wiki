@@ -15,6 +15,8 @@
 
 # Photos
 
+![](/Users/roni/Downloads/snapic/snapicsHomePage.jpg)
+
 # Albums
 
 # Session
