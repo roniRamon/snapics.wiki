@@ -1,3 +1,12 @@
 # React Component Hierarchy with Wireframes
+
 * Root
-* * App
+  * App
+    * NavBar
+    * Mainpage
+    * Footer
+
+# NavBar
+
+* NavBar
+  
