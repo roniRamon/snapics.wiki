@@ -14,19 +14,52 @@
       * State: `session`
 
 # Photos
-* `ImageIndexContainer` + `ImageIndex`
+* `PhotoIndexContainer` + `PhotoIndex`
   * Route:
-  * State: `Images`, `Users`
+  * State: `Photos`, `Users`
   * Components:
-    * `ImageIndexItem`
-    * State: `Image[:id]`, `User[:id]`
+    * `PhotoIndexItem`
+    * State: `Photos[:id]`, `User[:id]`
 
 
-* 
+* `PhotosShowContainer` + `PhotoShow`
+  * Routes: 
+  * State: `Photos[:id]`, `Users[:id]`, Comments[:id]
+  * Components:
+    * `PhotoIndexItem`
+      * State: `Photos[:id]`, `User[:id]`, Comments[:id]
+
+(same view as dashboard, but with different images from the redux store)
+
+* `ImageFormContainer` + `ImageForm`
+  * Routes:
+  * State:
 
 # Albums
 
-# Session
+* `AlbumShowContainer` + `AlbumIndex`
+  * Routes: 
+  * State: `Album`, `Users`
+  * Components:
+    * `AlbumIndexItem`
+      * State: `album[:id]`, `User[:id]`
 
+* `AlbumShowContainer` + `AlbumShow`
+  * Route: 
+  * State: `albums[:id]`, `users[:id]`, `photos`
+
+* `AlbumFormContainer` + `AlbumForm`
+  * Routes:
+  * State:
+
+# Tags
+  * `TagIndexContainer` + `TagIndex`
+    * Routes:
+    * State: `photos`
+
+# Session
 * `SessionFormContainer` + `SessionForm`
+  * Route: 
+  * State: errors.login
+
   
