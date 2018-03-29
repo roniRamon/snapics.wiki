@@ -29,9 +29,9 @@
     * `PhotoIndexItem`
       * State: `Photos[:id]`, `User[:id]`, Comments[:id]
 
-(same view as dashboard, but with different images from the redux store)
+(same view as dashboard, but with different photos from the redux store)
 
-* `ImageFormContainer` + `ImageForm`
+* `PhotoFormContainer` + `PhotoForm`
   * Routes:
   * State:
 
