@@ -35,6 +35,17 @@
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
 
+## album_photos
+
+| Column Name   | Data Type    | Details  |
+| ------------- |:-------------:| -----|
+| id            | integer     | not null, primary key |
+| album_id      | integer     |    not null, foreign key (references album), indexed|
+|photo_id       | integer |not null, foreign key (references photos), indexed |
+| description | string      |     |
+|created_at |datetime|not null|
+|updated_at |datetime|not null|
+
 ## comments 
 
  Column Name   | Data Type    | Details  |
@@ -64,5 +75,4 @@ Column Name   | Data Type    | Details  |
 |photo_id |integer|not null, foreign key (references photos), indexed|
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
-
 
