@@ -20,7 +20,7 @@
 | image_url     | string      |   not null |
 | owner_id      | integer     |    not null, foreign key (references users), indexed|
 |title          | string |not null |
-| description | string      |     |
+| description | text      |     |
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
 
