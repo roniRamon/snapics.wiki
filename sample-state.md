@@ -1,6 +1,6 @@
 # Sample State
 
-
+```javascript
 {
   entities: {
     photos: {
@@ -8,42 +8,43 @@
         id: 1,
         imageUrl: "",
         owner_id: 11,
-        title: "People 
-        tag: "people",
-        comments:20
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
-      },
-      3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+        title: "Star trails",
+        description: "North star in the sky"
+        tag: [3,4,6],
+        comments: [1,9, 10]
+        albums: [1,2]
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+        username: "user",
+        imgUrl: "userAvatar.jpg"
       }
-      23: {
-        id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+    },
+   comments: {
+      3: {
+        id: 3,
+        body: "i like your view",
+        authorId: 11,
+        photoId: 1
       }
+   },
+   tags: {
+     2: {
+       id: 2,
+       tagName: "sky" 
     }
+   },
+   albums:{
+      1: {
+       id: 1,
+       title: "CA sky at night",
+       description: "N/A",
+       ownerId: 11,
+       photos: [1, 2, 9, 11 ]
+     }
+   }
   },
   ui: {
     loading: true/false
@@ -54,6 +55,8 @@
   session: {
     id: 57,
     username: "user",
-    img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+    imgUrl: "userAvatar.jpg"
   }
 }
+
+```
