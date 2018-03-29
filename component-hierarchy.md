@@ -9,4 +9,15 @@
 # NavBar
 
 * `NavBar`
+  * Components:
+    * `SessionButtonsContainer` + `SessionButtons`
+      * State: `session`
+
+# Photos
+
+# Albums
+
+# Session
+
+* `SessionFormContainer` + `SessionForm`
   
