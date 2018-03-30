@@ -6,7 +6,7 @@
     photos: {
       1: {
         id: 1,
-        imageUrl: "",
+        imageUrl: "star_trails.jpg",
         owner_id: 11,
         title: "Star trails",
         description: "North star in the sky"
