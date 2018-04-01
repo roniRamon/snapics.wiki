@@ -16,6 +16,8 @@
 
 `/photo/:photoId/edit` - update a photo
 
+`/albums ` - show all the user albums
+
 `/album/:albumId` - album show
 
 `/album/:albumId/edit` - update an album
