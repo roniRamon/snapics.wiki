@@ -15,7 +15,7 @@
 
 # Photos
 * `PhotoIndexContainer` + `PhotoIndex`
-  * Route:
+  * Route: `/photos`
   * State: `Photos`, `Users`
   * Components:
     * `PhotoIndexItem`
@@ -25,7 +25,7 @@
 
 
 * `PhotosShowContainer` + `PhotoShow`
-  * Routes: 
+  * Routes: `/photo/:photoId`
   * State: `Photos[:id]`, `Users[:id]`, Comments[:id]
   * Components:
     * `PhotoIndexItem`
@@ -36,15 +36,15 @@
 ![](https://i.imgur.com/nDpaseA.jpg)
 
 * `PhotoFormContainer` + `PhotoForm`
-  * Routes:
-  * State:
+  * Routes: `/photo/:photoId/edit`, `/photo/new`
+  * State: `Photos[:id]`, `User[:id]`
 
 ![](https://i.imgur.com/PKLA1c0.jpg)
 
 # Albums
 
 * `AlbumIndexContainer` + `AlbumIndex`
-  * Routes: 
+  * Routes: `/albums`
   * State: `Album`, `Users`
   * Components:
     * `AlbumIndexItem`
@@ -53,23 +53,22 @@
 ![](https://i.imgur.com/P8N60Rj.jpg)
 
 * `AlbumShowContainer` + `AlbumShow`
-  * Route: 
+  * Route: `/album/:albumId`
   * State: `albums[:id]`, `users[:id]`, `photos`
 
 * `AlbumFormContainer` + `AlbumForm`
-  * Routes:
-  * State:
+  * Routes: `/album/:albumId/edit`, `/album/:albumId/`
+  * State: `albums[:id]`, `users[:id]`, `photos`
 
 ![](https://i.imgur.com/GdPG6T3.jpg)
 
 # Tags
   * `TagIndexContainer` + `TagIndex`
-    * Routes:
     * State: `photos`
 
 # Session
 * `SessionFormContainer` + `SessionForm`
-  * Route: 
+  * Route: `/signup` ,`/signin'
   * State: errors.login
 
 ![Start session](https://i.imgur.com/kMdM8rc.jpg)
