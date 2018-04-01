@@ -68,7 +68,7 @@
 
 # Session
 * `SessionFormContainer` + `SessionForm`
-  * Route: `/signup` ,`/login'
+  * Route: `/signup` ,`/login`
   * State: errors.login
 
 ![Start session](https://i.imgur.com/kMdM8rc.jpg)
