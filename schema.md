@@ -12,6 +12,9 @@
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
 
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+
 ## photos
 
 | Column Name   | Data Type    | Details  |
@@ -24,6 +27,9 @@
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
 
+* `owner_id` references `users`
+* index on `owner_id`
+
 ## albums
 
 | Column Name   | Data Type    | Details  |
@@ -31,9 +37,10 @@
 | id            | integer     | not null, primary key |
 | owner_id      | integer     |    not null, foreign key (references users), indexed|
 |title          | string |not null |
-| description | string      |     |
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
+
+* `owner_id` references `users`
 
 ## album_photos
 
@@ -42,9 +49,11 @@
 | id            | integer     | not null, primary key |
 | album_id      | integer     |    not null, foreign key (references album), indexed|
 |photo_id       | integer |not null, foreign key (references photos), indexed |
-| description | string      |     |
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
+
+* `album_id` references `albums`
+* `photo_id` references `photos`
 
 ## comments 
 
@@ -56,6 +65,9 @@
 |photo_id        | integer |not null, foreign key (references photos), indexed |
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
+
+* `photo_id` references `photos`
+* `author_id` references `users`
 
 ## tags 
 
@@ -76,3 +88,5 @@ Column Name   | Data Type    | Details  |
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
 
+* `tag_id ` references `tags`
+* `photo_id` references `photos`
