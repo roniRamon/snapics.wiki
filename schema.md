@@ -14,6 +14,7 @@
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
+* user has many photos, comments and albums
 
 ## photos
 
@@ -29,6 +30,8 @@
 
 * `owner_id` references `users`
 * index on `owner_id`
+* photo has many comments, many tags
+* photo belongs to a user
 
 ## albums
 
@@ -41,6 +44,9 @@
 |updated_at |datetime|not null|
 
 * `owner_id` references `users`
+* album has many photos
+* album belongs to a user
+
 
 ## album_photos
 
@@ -55,6 +61,7 @@
 * `album_id` references `albums`
 * `photo_id` references `photos`
 
+
 ## comments 
 
  Column Name   | Data Type    | Details  |
@@ -68,6 +75,8 @@
 
 * `photo_id` references `photos`
 * `author_id` references `users`
+* comment belongs to a user
+* comment belongs to a photo
 
 ## tags 
 
@@ -77,6 +86,8 @@ Column Name   | Data Type    | Details  |
 |tag_name |string|not null|
 |created_at |datetime|not null|
 |updated_at |datetime|not null|
+
+* tag belongs to a photo
 
 ## tagging 
 
