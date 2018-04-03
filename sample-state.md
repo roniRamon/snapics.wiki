@@ -7,7 +7,7 @@
       1: {
         id: 1,
         imageUrl: "star_trails.jpg",
-        owner_id: 11,
+        ownerId: 11,
         title: "Star trails",
         description: "North star in the sky"
         tag: [3,4,6],
