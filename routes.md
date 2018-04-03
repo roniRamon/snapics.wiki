@@ -40,17 +40,17 @@
 
 ### **`tags`**
 
-`POST /api/tags` - create tag
+`POST /api/photos/:id/tags` - create tag
 
 `DELET /api/tags/:id` - remove a tag
 
 ### **`comments`**
 
-`POST /api/comments` - create a comment
+`POST /api/photos/:id/comments` - create a comment
 
 `PATCH /api/comments/:id` - edit a comment
 
-`DELET /api/tags/:id` - remove a tag
+`DELET /api/comments/:id` - remove a comment
 
 ### **`albums`**
 
