@@ -30,7 +30,7 @@
 
 * `owner_id` references `users`
 * index on `owner_id`
-* photo has many comments, many tags
+* photo has many comments and many tags
 * photo belongs to a user
 
 ## albums
