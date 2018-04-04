@@ -2,7 +2,7 @@ Welcome to the snapics wiki!
 
 # SnaPics Proposal
 
-[SnaPics Heroku]() (this link doesn't work yet...)
+[SnaPics Heroku](https://snap-pics.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
