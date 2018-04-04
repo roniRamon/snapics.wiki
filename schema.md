@@ -21,7 +21,7 @@
 | Column Name   | Data Type    | Details  |
 | ------------- |:-------------:| -----|
 | id            | integer     | not null, primary key |
-| image_url     | string      |   not null |
+| img_url     | string      |   not null |
 | owner_id      | integer     |    not null, foreign key (references users), indexed|
 |title          | string |not null |
 | description | text      |     |
