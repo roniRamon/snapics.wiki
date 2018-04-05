@@ -6,7 +6,7 @@
 
 `/signup`
 
-`/photos` - all photos, homepage
+`/explore` - all photos, homepage
 
 `/users/:userId` - user profile
 
