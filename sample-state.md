@@ -9,7 +9,8 @@
         imageUrl: "star_trails.jpg",
         ownerId: 11,
         title: "Star trails",
-        description: "North star in the sky"
+        description: "North star in the sky",
+        username: "user"
         tag: [3,4,6],
         comments: [1,9, 10]
         albums: [1,2]
