@@ -41,7 +41,6 @@
       1: {
        id: 1,
        title: "CA sky at night",
-       description: "N/A",
        ownerId: 11,
        photos: [1, 2, 9, 11 ]
      }
