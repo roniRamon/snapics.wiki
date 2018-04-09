@@ -20,7 +20,8 @@
       11: {
         id: 11,
         username: "user",
-        imgUrl: "userAvatar.jpg"
+        imgUrl: "userAvatar.jpg",
+        albums: [1,2,3]
       }
     },
    comments: {
