@@ -1,6 +1,6 @@
 Welcome to the snapics wiki!
 
-# SnaPics Proposal
+# SnaPics
 
 [SnaPics Heroku](https://snap-pics.herokuapp.com/#/)
 
